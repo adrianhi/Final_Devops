@@ -3,6 +3,7 @@
 Aplicación web **Hola Mundo** desarrollada en **Node.js + Express**, con pruebas unitarias en **Jest + Supertest**, contenerizada con **Docker** y automatizada mediante **GitHub Actions** para publicar la imagen en **Docker Hub** y desplegar en producción en **Render**.
 
 Repositorio público: https://github.com/adrianhi/Final_Devops
+Aplicación en producción: https://final-devops-hola-mundo.onrender.com/
 
 ---
 
@@ -103,4 +104,4 @@ Ve a la pestaña **Actions** en GitHub:
 ## Entregables de la práctica
 
 1. **Enlace del repositorio público**: `https://github.com/adrianhi/Final_Devops`
-2. **URL de la aplicación en producción**: `https://<tu-servicio>.onrender.com`
+2. **URL de la aplicación en producción**: `https://final-devops-hola-mundo.onrender.com/`
